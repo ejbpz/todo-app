@@ -48,4 +48,8 @@ pnpm run dev
 - pnpm (package manager)
 
 ## 📜 License
-This project is open-source. Feel free to use, modify or share it!
+
+This project is licensed under the MIT License.
+See the [`LICENSE`](LICENSE) file for details.
+
+Copyright © 2026 Eduardo José Brenes Pérez.
